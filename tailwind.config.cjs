@@ -4,6 +4,14 @@ module.exports = {
         "index.html",
         "src/**/*.{js,ts,jsx,tsx}",
     ],
-    theme: { extend: {} },
+    theme: {
+        extend: {
+            fontFamily: {
+                sans: ['var(--font-family)', 'sans-serif'],
+                raleway: ['var(--second-family)', 'sans-serif'],
+                gilroy: ['var(--third-family)', 'sans-serif'],
+            },
+        }
+    },
     plugins: [],
 };

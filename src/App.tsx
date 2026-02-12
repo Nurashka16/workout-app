@@ -1,10 +1,14 @@
-function App() {
+
+import GuaranteeFooter from "./common/components/GuaranteeFooter";
+import PricingSection from "./common/components/PricingSection";
+import TimerPromotion from "./common/components/TimerPromotion";
+
+export default function App() {
   return (
-    <div className="p-10 bg-blue-500 text-white">
-      Tailwind работает!
-      <div className="text-red-500">TEST</div>
+    <div className="bg-[#232829] min-h-screen flex flex-col items-center w-full">
+      <TimerPromotion />
+      <PricingSection />
+      <GuaranteeFooter />
     </div>
   );
 }
-
-export default App;

@@ -1,3 +1,13 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root {
+    --font-family: "Montserrat", sans-serif;
+    --second-family: "Raleway", sans-serif;
+    --third-family: "Gilroy", sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+}
